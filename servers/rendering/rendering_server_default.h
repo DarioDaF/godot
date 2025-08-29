@@ -698,6 +698,7 @@ public:
 	FUNC2(viewport_set_use_xr, RID, bool)
 #endif // XR_DISABLED
 
+	FUNC2(viewport_set_use_mipmaps, RID, bool)
 	FUNC3(viewport_set_size, RID, int, int)
 
 	FUNC2(viewport_set_active, RID, bool)
